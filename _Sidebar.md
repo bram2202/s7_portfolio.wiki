@@ -1,4 +1,4 @@
-* [Inhoudsopgaven](https://github.com/bram2202/s7_portfolio/wiki/Inhoudsopgaven)
+* [Inhoudsopgaven](https://github.com/bram2202/s7_portfolio/wiki)
 * [Leeruitkomsten](https://github.com/bram2202/s7_portfolio/wiki/Leeruitkomsten)
   * [1. Analysis](https://github.com/bram2202/s7_portfolio/wiki/Leeruitkomsten---Analysis)
   * [2. Advice](https://github.com/bram2202/s7_portfolio/wiki/Leeruitkomsten---Analysis)
