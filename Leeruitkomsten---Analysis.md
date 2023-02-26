@@ -1,3 +1,1 @@
-# Leeruitkomsten - Analysis
-
 dingen
