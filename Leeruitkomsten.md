@@ -1,7 +1,7 @@
 # 1. Analysis
 You are able to carry out a requirement analysis for a software system with various stakeholders in a context of existing systems. And, you can define acceptance criteria based on quality properties and a risk analysis carried out with, among others, attention for security aspects.
 
-[link](/Leeruitkomsten-Analysis)
+[link](https://github.com/bram2202/s7_portfolio/wiki/Leeruitkomsten-Analysis)
 
 # 2. Advice
 You are able to give advice concerning the choice of software architecture or existing software frameworks whereby cost aspects and quality properties such as availability, performance, security and scalability play a role. And, you can provide advice about the approach to take during the processing and consultation of large quantities of data with attention for privacy. Moreover, you are able to provide advice on the organisation of a software development process, including the test process.
